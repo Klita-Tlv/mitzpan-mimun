@@ -399,5 +399,7 @@ MIMUN.tr.es = {
   "כפר עזה": "Kfar Aza (כפר עזה)",
   "מפלסים": "Mefalsim (מפלסים)",
   "נחל עוז": "Nahal Oz (נחל עוז)",
-  "ניר עם": "Nir Am (ניר עם)"
+  "ניר עם": "Nir Am (ניר עם)",
+  "ייתכנו טעויות או שינויים במידע. במקרה של סתירה, הנוסח באתר הקרן הוא הקובע. הופעת קרן באתר אינה המלצה עליה.": "La información puede contener errores o cambiar. En caso de contradicción, prevalece el texto del sitio del fondo. Que un fondo aparezca aquí no es una recomendación.",
+  "כל הזכויות שמורות. אין להעתיק את האתר או את הקוד שלו, או להשתמש בהם, ללא אישור.": "Todos los derechos reservados. No se permite copiar ni reutilizar este sitio ni su código sin autorización."
 };
