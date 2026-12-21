@@ -400,6 +400,10 @@ MIMUN.tr.es = {
   "מפלסים": "Mefalsim (מפלסים)",
   "נחל עוז": "Nahal Oz (נחל עוז)",
   "ניר עם": "Nir Am (ניר עם)",
-  "ייתכנו טעויות או שינויים במידע. במקרה של סתירה, הנוסח באתר הקרן הוא הקובע. הופעת קרן באתר אינה המלצה עליה.": "La información puede contener errores o cambiar. En caso de contradicción, prevalece el texto del sitio del fondo. Que un fondo aparezca aquí no es una recomendación.",
-  "כל הזכויות שמורות. אין להעתיק את האתר או את הקוד שלו, או להשתמש בהם, ללא אישור.": "Todos los derechos reservados. No se permite copiar ni reutilizar este sitio ni su código sin autorización."
+  "ט.ל.ח. המידע עשוי להשתנות. במקרה של סתירה, הנוסח באתר הקרן הוא הקובע. הופעת קרן באתר אינה המלצה עליה.": "La información puede contener errores o cambiar. En caso de contradicción, prevalece el texto del sitio del fondo. Que un fondo aparezca aquí no es una recomendación.",
+  "כל הזכויות שמורות. אין להעתיק את האתר או את הקוד שלו, או להשתמש בהם, ללא אישור.": "Todos los derechos reservados. No se permite copiar ni reutilizar este sitio ni su código sin autorización.",
+  "כניסה לאתר": "Entrar en el sitio",
+  "סיסמה": "Contraseña",
+  "הסיסמה לא נכונה. אפשר לנסות שוב.": "La contraseña no es correcta. Puede intentarlo de nuevo.",
+  "כניסה": "Entrar"
 };

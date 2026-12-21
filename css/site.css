@@ -17,6 +17,7 @@ button,input,select{font:inherit;color:inherit}
 button{cursor:pointer}
 a{color:var(--deep)}
 :focus-visible{outline:3px solid var(--focus);outline-offset:3px}
+[tabindex="-1"]:focus-visible{outline:0}
 .skip{position:absolute;inset-inline-start:16px;top:-80px;background:var(--deep);color:#fff;padding:12px 18px;border-radius:12px;z-index:9}
 .skip:focus{top:12px}
 
@@ -43,17 +44,22 @@ a{color:var(--deep)}
 
 /* פתיחה */
 .intro{flex:1;display:flex;flex-direction:column;justify-content:space-between;text-align:center}
-.intro-text{padding:clamp(20px,5vh,56px) 20px 24px;max-width:680px;margin:0 auto;display:grid;justify-items:center;gap:18px}
+.intro-text{padding:clamp(20px,5vh,56px) 20px 24px;max-width:820px;margin:0 auto;display:grid;justify-items:center;gap:18px}
 h1{font-size:clamp(2.125rem,6vw,3.5rem);line-height:1.08;letter-spacing:-.02em}
-.intro-text p{font-size:1.1875rem;max-width:32em}
+.intro-text p{font-size:1.1875rem;max-width:none;text-wrap:balance}
 .intro-text .small{font-size:.9375rem;color:var(--soft)}
 .go{min-height:56px;padding:12px 40px;border:0;border-radius:99px;background:var(--deep);color:#fff;font-weight:600;font-size:1.125rem;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;text-align:center;transition:background .2s,transform .2s}
 .go:hover{background:var(--ink);transform:translateY(-1px)}
 .intro-text{position:relative;z-index:1}
-.scene{display:block;overflow:visible;width:100%;height:clamp(230px,44vh,460px)}
+.scene{display:block;overflow:visible;width:100%;height:max(clamp(230px,44vh,460px),24.5vw)}
 .c-sun{fill:var(--sun)}.c-h1{fill:#d3e9cf}.c-h2{fill:#a9d3aa}.c-h3{fill:#4f9d74}.c-green{fill:#2f8a61}.c-leaf2{fill:#1f6f4d}.c-deep{fill:#155740}.c-wall{fill:#fffdf4}.c-wall2{fill:#ece9d6}.c-white{fill:#fff}.c-glass{fill:#cfe9ea}.c-shine{fill:#e8f6f5}.c-pot{fill:#d98c5f}.c-trunk{fill:#8a6243}.c-shade{fill:#7fb88c}
 .sway{transform-box:fill-box;transform-origin:50% 100%;animation:sway 5s ease-in-out infinite alternate}.late{animation-delay:-2.4s}
 @keyframes sway{from{transform:rotate(-4deg)}to{transform:rotate(5deg)}}
+
+.gate{width:min(360px,100%);justify-items:stretch;gap:12px}
+.gate label{font-weight:600;text-align:start}
+.gate input{width:100%;min-height:60px;border:1.5px solid var(--edge);border-radius:18px;background:var(--card);padding:10px 20px;font-size:1.25rem;direction:ltr;text-align:center}
+.locked footer{display:none}
 
 /* שאלה */
 .ask{width:min(720px,100%);margin:0 auto;padding:8px 20px 48px}
@@ -126,7 +132,7 @@ aside li{display:grid;grid-template-columns:1fr auto;align-items:center;padding:
 aside li span{font-size:.9375rem;color:var(--soft)}aside li strong{display:block;color:var(--ink);font-weight:600;font-size:1rem;line-height:1.35}
 aside .plain{font-weight:500}
 footer{background:var(--deep);color:#fff;padding:22px clamp(16px,4vw,48px);font-size:.9375rem}
-footer p{max-width:76ch}footer p+p{margin-top:6px}
+footer p{max-width:none;text-wrap:pretty}footer p+p{margin-top:6px}
 @media(max-width:860px){.r-grid{grid-template-columns:minmax(0,1fr)}aside{position:static}}
 @media(max-width:1240px){.top{display:grid;grid-template-columns:minmax(0,1fr) auto;row-gap:12px}.langs{grid-row:2;grid-column:1/-1}}
 @media(max-width:640px){.top{padding-block:12px 8px}.langs{flex-wrap:wrap}.langs button{padding:4px 14px}body:not([data-screen=intro]) .langs{flex-wrap:nowrap;justify-content:flex-start;overflow-x:auto;padding:4px 4px 10px;margin-inline:-4px}.intro-text{padding-top:16px;gap:14px}}

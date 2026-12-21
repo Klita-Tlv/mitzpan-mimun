@@ -12,7 +12,7 @@
     e.append(...kids.flat().filter(k => k !== null && k !== undefined && k !== false).map(k => typeof k === "string" ? say(k).replace(/ ₪/g, "\u00a0₪") : k));
     return e;
   };
-  const date = s => M.lang === "he" ? s.split("-").reverse().map(Number).join(".") : new Intl.DateTimeFormat(M.languages[M.lang][1], { day: "numeric", month: "long", year: "numeric", calendar: "gregory" }).format(new Date(s + "T12:00:00"));
+  const date = s => M.lang === "he" ? s.split("-").reverse().map(Number).join(".") : new Intl.DateTimeFormat(M.languages[M.lang][1], { day: "numeric", month: "long", year: "numeric", calendar: "gregory" }).format(new Date(s + "T12:00:00")).replace(/\sг\.$/, " года");
   const show = id => { document.body.dataset.screen = id; for (const s of ["intro", "ask", "results"]) $(s).hidden = s !== id; reveal(); };
   /* בטלפון שורת השפות נגללת. מוודא שהשפה שנבחרה נראית */
   const reveal = () => { const b = document.querySelector("#langs [aria-pressed=true]"), bar = $("langs"); if (b) bar.scrollLeft += b.getBoundingClientRect().left + b.offsetWidth / 2 - bar.getBoundingClientRect().left - bar.clientWidth / 2; };
@@ -135,6 +135,27 @@
     $("r-title").focus({ preventScroll: true });
     scrollTo(0, 0);
   }
+
+  /* מסך הסיסמה. מסתיר את האתר ממי שהגיע במקרה. הקוד עצמו גלוי, ולכן זו לא הגנה על מידע סודי. */
+  const hex = h => new Uint8Array(h.match(/../g).map(x => parseInt(x, 16)));
+  async function checkWord(word) {
+    const [salt, want] = M.site.gate.split(":");
+    const key = await crypto.subtle.importKey("raw", new TextEncoder().encode(word), "PBKDF2", false, ["deriveBits"]);
+    const bits = new Uint8Array(await crypto.subtle.deriveBits({ name: "PBKDF2", hash: "SHA-256", salt: hex(salt), iterations: 600000 }, key, 256));
+    return hex(want).every((b, i) => b === bits[i]);
+  }
+  const setLocked = on => { document.body.classList.toggle("locked", on); $("gate").hidden = !on; $("welcome").hidden = on; };
+  $("gate").addEventListener("submit", async e => {
+    e.preventDefault();
+    const input = $("gate-word");
+    $("gate-error").hidden = true; $("gate-go").disabled = true;
+    const ok = await checkWord(input.value.trim()).catch(() => false);
+    $("gate-go").disabled = false;
+    input.value = "";
+    if (ok) { input.removeAttribute("aria-invalid"); setLocked(false); $("intro-title").focus({ preventScroll: true }); scrollTo(0, 0); }
+    else { $("gate-error").hidden = false; input.setAttribute("aria-invalid", "true"); input.focus(); }
+  });
+  setLocked(!!M.site.gate);
 
   $("start").addEventListener("click", () => { const w = M.walk(answers); remember(w.asked.length); if (w.next) ask(w.next); else results(); });
   $("back").addEventListener("click", back);

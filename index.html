@@ -6,10 +6,13 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self'; font-src 'self'; img-src 'self'; form-action 'none'; base-uri 'none'">
 <meta name="referrer" content="no-referrer">
+<!-- מבקש ממנועי חיפוש לא להציג את האתר. מוחקים את השורה הבאה כשהאתר נפתח לציבור -->
+<meta name="robots" content="noindex, nofollow">
 <title>מימון לעסק</title>
-<meta name="claude:search" content="שאלון קצר בעברית שעוזר ליזמים ולבעלי עסקים בישראל לראות אילו קרנות ומסלולי הלוואה כדאי לבדוק. עונים שאלה אחר שאלה ומקבלים כרטיסים עם תנאים וקישורים לאתרי הקרנות. אפשר לעבור לאנגלית, רוסית, צרפתית, ספרדית ואמהרית. עיצוב ירוק ובהיר עם איור של גבעות וחנות, ותפריט נגישות.">
+<meta name="claude:search" content="שאלון קצר בעברית שעוזר ליזמים ולבעלי עסקים בישראל לראות אילו קרנות ומסלולי הלוואה כדאי לבדוק. עונים שאלה אחר שאלה ומקבלים כרטיסים עם תנאים וקישורים לאתרי הקרנות. אפשר לעבור לאנגלית, רוסית, צרפתית, ספרדית ואמהרית. עיצוב ירוק ובהיר עם איור של גבעות וחנות, ותפריט נגישות. הכניסה במסך סיסמה.">
 <meta name="description" content="שאלון קצר שעוזר לבעלי עסקים בישראל לראות אילו קרנות ומסלולי מימון כדאי לבדוק.">
-<link rel="stylesheet" href="css/site.css">
+<!-- אחרי כל שינוי בקבצים מעלים את המספר שאחרי v= בכל השורות, כדי שהדפדפנים יטענו את הגרסה החדשה -->
+<link rel="stylesheet" href="css/site.css?v=3">
 </head>
 <body>
 <a class="skip" href="#main">דילוג לתוכן</a>
@@ -36,17 +39,24 @@
 </section>
 
 <main id="main" tabindex="-1">
+  <noscript><p><strong>כדי להשתמש בשאלון צריך להפעיל JavaScript בדפדפן.</strong></p></noscript>
 
   <section id="intro" class="intro">
-    <div class="intro-text">
+    <form class="intro-text gate" id="gate" hidden>
+      <h1 id="gate-title" tabindex="-1">כניסה לאתר</h1>
+      <label for="gate-word">סיסמה</label>
+      <input id="gate-word" type="password" autocomplete="current-password" autocapitalize="none" spellcheck="false" aria-describedby="gate-error">
+      <div role="alert"><p class="error" id="gate-error" hidden>הסיסמה לא נכונה. אפשר לנסות שוב.</p></div>
+      <button class="go" id="gate-go">כניסה</button>
+    </form>
+    <div class="intro-text" id="welcome" hidden>
       <h1 id="intro-title" tabindex="-1">איזה מימון מתאים לעסק שלך?</h1>
       <p>עונים על כמה שאלות קצרות, ורואים אילו קרנות ומסלולי הלוואה כדאי לבדוק, ולאן לפנות.</p>
       <button type="button" class="go" id="start">מתחילים</button>
       <p class="small">התשובות נשארות בדפדפן שלך. הן לא נשלחות ולא נשמרות, ונמחקות ברענון או בסגירה של העמוד.</p>
-      <noscript><p><strong>כדי להשתמש בשאלון צריך להפעיל JavaScript בדפדפן.</strong></p></noscript>
     </div>
     <svg class="scene" viewBox="0 0 1200 420" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
-      <circle class="c-sun" cx="250" cy="120" r="54"/>
+      <circle class="c-sun" cx="150" cy="128" r="54"/>
       <path class="c-h1" d="M0 230C160 130 330 150 480 215S800 300 960 190s180-60 240-50v280H0z"/>
       <path class="c-h2" d="M0 300c190-90 370-70 560-10s420 40 640-60v190H0z"/>
       <g>
@@ -97,22 +107,21 @@
 
 <footer>
   <p>המידע באתר מבוסס על מה שהקרנות מציגות באתרים שלהן במועד הבדיקה. זו הכוונה ראשונית ללא התחייבות, והיא לא מחליפה ייעוץ. כל קרן קובעת את התנאים, את הזכאות ואת אישור ההלוואה.</p>
-  <p>ייתכנו טעויות או שינויים במידע. במקרה של סתירה, הנוסח באתר הקרן הוא הקובע. הופעת קרן באתר אינה המלצה עליה.</p>
-  <p id="checked"></p>
-  <p>כל הזכויות שמורות. אין להעתיק את האתר או את הקוד שלו, או להשתמש בהם, ללא אישור.</p>
+  <p>ט.ל.ח. המידע עשוי להשתנות. במקרה של סתירה, הנוסח באתר הקרן הוא הקובע. הופעת קרן באתר אינה המלצה עליה.</p>
+  <p class="last"><span id="checked"></span> <span>כל הזכויות שמורות. אין להעתיק את האתר או את הקוד שלו, או להשתמש בהם, ללא אישור.</span></p>
 </footer>
 
-<script src="data/tracks.js"></script>
-<script src="data/sectors.js"></script>
-<script src="text/he.js"></script>
-<script src="text/en.js"></script>
-<script src="text/ru.js"></script>
-<script src="text/fr.js"></script>
-<script src="text/es.js"></script>
-<script src="text/am.js"></script>
-<script src="js/rules.js"></script>
-<script src="js/questions.js"></script>
-<script src="js/a11y.js"></script>
-<script src="js/app.js"></script>
+<script src="data/tracks.js?v=3"></script>
+<script src="data/sectors.js?v=3"></script>
+<script src="text/he.js?v=3"></script>
+<script src="text/en.js?v=3"></script>
+<script src="text/ru.js?v=3"></script>
+<script src="text/fr.js?v=3"></script>
+<script src="text/es.js?v=3"></script>
+<script src="text/am.js?v=3"></script>
+<script src="js/rules.js?v=3"></script>
+<script src="js/questions.js?v=3"></script>
+<script src="js/a11y.js?v=3"></script>
+<script src="js/app.js?v=3"></script>
 </body>
 </html>
