@@ -56,6 +56,9 @@ h1{font-size:clamp(2.125rem,6vw,3.5rem);line-height:1.08;letter-spacing:-.02em}
 .sway{transform-box:fill-box;transform-origin:50% 100%;animation:sway 5s ease-in-out infinite alternate}.late{animation-delay:-2.4s}
 @keyframes sway{from{transform:rotate(-4deg)}to{transform:rotate(5deg)}}
 
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;color:var(--deep)}
+.brand svg,.mark svg{display:block;flex:none}.mark{justify-self:center}
+.gate h1{font-size:clamp(2rem,6vw,2.75rem);margin-bottom:8px}
 .gate{width:min(360px,100%);justify-items:stretch;gap:12px}
 .gate label{font-weight:600;text-align:start}
 .gate input{width:100%;min-height:60px;border:1.5px solid var(--edge);border-radius:18px;background:var(--card);padding:10px 20px;font-size:1.25rem;direction:ltr;text-align:center}

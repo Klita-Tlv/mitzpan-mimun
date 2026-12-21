@@ -8,11 +8,13 @@
 <meta name="referrer" content="no-referrer">
 <!-- מבקש ממנועי חיפוש לא להציג את האתר. מוחקים את השורה הבאה כשהאתר נפתח לציבור -->
 <meta name="robots" content="noindex, nofollow">
-<title>מימון לעסק</title>
-<meta name="claude:search" content="שאלון קצר בעברית שעוזר ליזמים ולבעלי עסקים בישראל לראות אילו קרנות ומסלולי הלוואה כדאי לבדוק. עונים שאלה אחר שאלה ומקבלים כרטיסים עם תנאים וקישורים לאתרי הקרנות. אפשר לעבור לאנגלית, רוסית, צרפתית, ספרדית ואמהרית. עיצוב ירוק ובהיר עם איור של גבעות וחנות, ותפריט נגישות. הכניסה במסך סיסמה.">
+<title>מצפן מימון</title>
+<link rel="icon" type="image/png" href="assets/icon.png">
+<link rel="apple-touch-icon" href="assets/icon-180.png">
+<meta name="claude:search" content="מצפן מימון: שאלון קצר בעברית שעוזר ליזמים ולבעלי עסקים בישראל לראות אילו קרנות ומסלולי הלוואה כדאי לבדוק. עונים שאלה אחר שאלה ומקבלים כרטיסים עם תנאים וקישורים לאתרי הקרנות. אפשר לעבור לאנגלית, רוסית, צרפתית, ספרדית ואמהרית. עיצוב ירוק ובהיר עם איור של גבעות וחנות, ותפריט נגישות. הכניסה במסך סיסמה.">
 <meta name="description" content="שאלון קצר שעוזר לבעלי עסקים בישראל לראות אילו קרנות ומסלולי מימון כדאי לבדוק.">
 <!-- אחרי כל שינוי בקבצים מעלים את המספר שאחרי v= בכל השורות, כדי שהדפדפנים יטענו את הגרסה החדשה -->
-<link rel="stylesheet" href="css/site.css?v=3">
+<link rel="stylesheet" href="css/site.css?v=4">
 </head>
 <body>
 <a class="skip" href="#main">דילוג לתוכן</a>
@@ -43,13 +45,15 @@
 
   <section id="intro" class="intro">
     <form class="intro-text gate" id="gate" hidden>
-      <h1 id="gate-title" tabindex="-1">כניסה לאתר</h1>
+      <div class="mark"><svg viewBox="0 0 40 40" width="64" height="64" aria-hidden="true"><circle class="c-deep" cx="20" cy="20" r="19"/><circle class="c-wall" cx="20" cy="20" r="14.5"/><path class="c-green" d="M27.5 12.5L23 23l-6-6z"/><path class="c-sun" d="M12.5 27.5L17 17l6 6z"/></svg></div>
+      <h1 id="gate-title" tabindex="-1">מצפן מימון</h1>
       <label for="gate-word">סיסמה</label>
       <input id="gate-word" type="password" autocomplete="current-password" autocapitalize="none" spellcheck="false" aria-describedby="gate-error">
       <div role="alert"><p class="error" id="gate-error" hidden>הסיסמה לא נכונה. אפשר לנסות שוב.</p></div>
       <button class="go" id="gate-go">כניסה</button>
     </form>
     <div class="intro-text" id="welcome" hidden>
+      <p class="brand"><svg viewBox="0 0 40 40" width="30" height="30" aria-hidden="true"><circle class="c-deep" cx="20" cy="20" r="19"/><circle class="c-wall" cx="20" cy="20" r="14.5"/><path class="c-green" d="M27.5 12.5L23 23l-6-6z"/><path class="c-sun" d="M12.5 27.5L17 17l6 6z"/></svg><span>מצפן מימון</span></p>
       <h1 id="intro-title" tabindex="-1">איזה מימון מתאים לעסק שלך?</h1>
       <p>עונים על כמה שאלות קצרות, ורואים אילו קרנות ומסלולי הלוואה כדאי לבדוק, ולאן לפנות.</p>
       <button type="button" class="go" id="start">מתחילים</button>
@@ -111,17 +115,17 @@
   <p class="last"><span id="checked"></span> <span>כל הזכויות שמורות. אין להעתיק את האתר או את הקוד שלו, או להשתמש בהם, ללא אישור.</span></p>
 </footer>
 
-<script src="data/tracks.js?v=3"></script>
-<script src="data/sectors.js?v=3"></script>
-<script src="text/he.js?v=3"></script>
-<script src="text/en.js?v=3"></script>
-<script src="text/ru.js?v=3"></script>
-<script src="text/fr.js?v=3"></script>
-<script src="text/es.js?v=3"></script>
-<script src="text/am.js?v=3"></script>
-<script src="js/rules.js?v=3"></script>
-<script src="js/questions.js?v=3"></script>
-<script src="js/a11y.js?v=3"></script>
-<script src="js/app.js?v=3"></script>
+<script src="data/tracks.js?v=4"></script>
+<script src="data/sectors.js?v=4"></script>
+<script src="text/he.js?v=4"></script>
+<script src="text/en.js?v=4"></script>
+<script src="text/ru.js?v=4"></script>
+<script src="text/fr.js?v=4"></script>
+<script src="text/es.js?v=4"></script>
+<script src="text/am.js?v=4"></script>
+<script src="js/rules.js?v=4"></script>
+<script src="js/questions.js?v=4"></script>
+<script src="js/a11y.js?v=4"></script>
+<script src="js/app.js?v=4"></script>
 </body>
 </html>

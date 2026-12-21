@@ -11,7 +11,7 @@ MIMUN.site = {
 };
 
 MIMUN.text = {
-  title: "מימון לעסק",
+  title: "מצפן מימון",
   count: "שאלה {n} מתוך {total} לכל היותר",
   next: "המשך", amountLabel: "סכום בשקלים",
   amountError: "צריך לכתוב סכום גדול מאפס, או לבחור „עדיין לא ידוע”.",

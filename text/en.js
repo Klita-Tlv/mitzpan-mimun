@@ -3,7 +3,7 @@ globalThis.MIMUN = globalThis.MIMUN || {};
 MIMUN.tr = MIMUN.tr || {};
 
 MIMUN.tr.en = {
-  "מימון לעסק": "Business funding",
+  "מצפן מימון": "Funding Compass",
   "שאלה {n} מתוך {total} לכל היותר": "Question {n} of {total} at most",
   "המשך": "Continue",
   "סכום בשקלים": "Amount in shekels",
@@ -402,7 +402,6 @@ MIMUN.tr.en = {
   "ניר עם": "Nir Am (ניר עם)",
   "ט.ל.ח. המידע עשוי להשתנות. במקרה של סתירה, הנוסח באתר הקרן הוא הקובע. הופעת קרן באתר אינה המלצה עליה.": "The information may contain errors or change. If there is a contradiction, the wording on the fund's website prevails. A fund's appearance here is not a recommendation.",
   "כל הזכויות שמורות. אין להעתיק את האתר או את הקוד שלו, או להשתמש בהם, ללא אישור.": "All rights reserved. This website and its code may not be copied or reused without permission.",
-  "כניסה לאתר": "Enter the website",
   "סיסמה": "Password",
   "הסיסמה לא נכונה. אפשר לנסות שוב.": "That password isn't right. You can try again.",
   "כניסה": "Enter"
