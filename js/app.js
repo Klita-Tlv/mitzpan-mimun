@@ -185,7 +185,6 @@
     root.lang = code; root.dir = code === "he" ? "rtl" : "ltr";
     document.title = say(T.title);
     fixed.forEach(([key, set]) => set(say(key)));
-    $("logo").replaceChildren(el("img", { src: M.site.logo, alt: say(M.site.logoAlt), width: 640, height: 159 }));
     $("checked").textContent = say(T.checked, { d: date(M.tracks.filter(t => t.visible).map(t => t.checkedAt).sort()[0]) });
     document.querySelectorAll("#langs button").forEach(b => b.setAttribute("aria-pressed", b.lang === code));
     M.refreshA11y();

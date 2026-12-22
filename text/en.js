@@ -39,7 +39,6 @@ MIMUN.tr.en = {
   "פועל": "On",
   "כבוי": "Off",
   "התרגום הוא לנוחות בלבד. הנוסח הקובע הוא זה שבאתר הקרן, ורוב אתרי הקרנות והטפסים הם בעברית.": "This translation is for convenience only. The wording on the fund's website prevails, and most of the funds' websites and forms are in Hebrew.",
-  "משרד העלייה והקליטה": "Ministry of Aliyah and Integration",
   "הסכום המזערי במסלול הוא {min}": "The minimum amount for this option is {min}",
   "קרן נתן": "Keren Natan (קרן נתן)",
   "קרן נתן (חל״צ)": "Keren Natan, public benefit company",

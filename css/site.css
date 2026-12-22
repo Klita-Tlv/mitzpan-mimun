@@ -23,8 +23,8 @@ a{color:var(--deep)}
 
 /* כותרת עליונה */
 .top{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:16px clamp(16px,4vw,48px)}
-.logo img{display:block;width:min(270px,100%);height:auto}
-.logo{flex:0 1 270px}
+.logo{flex:0 1 220px;font-size:1.125rem;line-height:1.25}
+[data-screen=intro] .logo{visibility:hidden}
 .langs{flex:none;display:flex;gap:8px;justify-content:center}
 .langs button{flex:none;min-height:44px;padding:6px 18px;border:1.5px solid var(--line);border-radius:99px;background:var(--card);font-size:1rem;font-weight:500}
 .langs button:hover{background:var(--mint)}

@@ -5,7 +5,6 @@
 globalThis.MIMUN = globalThis.MIMUN || {};
 
 MIMUN.site = {
-  logo: "assets/logo.png", logoAlt: "משרד העלייה והקליטה",
   /* מסך הסיסמה. כאן נשמר ערך מעורבל ולא הסיסמה עצמה. כדי לבטל את המסך: gate: "" */
   gate: "ba12b47d7ce563a1ca72b84b74aa695a:fe7a476ae51f042e51a03ae8518dc7dcda8d025ce764b0d48c05d6dcd39bdcc4"
 };

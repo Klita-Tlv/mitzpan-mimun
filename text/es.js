@@ -39,7 +39,6 @@ MIMUN.tr.es = {
   "פועל": "Activado",
   "כבוי": "Desactivado",
   "התרגום הוא לנוחות בלבד. הנוסח הקובע הוא זה שבאתר הקרן, ורוב אתרי הקרנות והטפסים הם בעברית.": "La traducción es solo orientativa. Prevalece el texto del sitio del fondo. La mayoría de los sitios y formularios de los fondos están en hebreo.",
-  "משרד העלייה והקליטה": "Ministerio de Aliá e Integración",
   "הסכום המזערי במסלול הוא {min}": "El importe mínimo de esta opción es {min}",
   "קרן נתן": "Keren Natan (קרן נתן)",
   "קרן נתן (חל״צ)": "Keren Natan, sociedad de utilidad pública",
